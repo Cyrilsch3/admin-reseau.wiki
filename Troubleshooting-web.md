@@ -26,7 +26,7 @@ Démarrage service mail avec : service postfix start --> succès
 ## 2.Collecte des symptômes 
 
 
-**Ip a :**
+**Ip a :**bsuaés**
 
 On vérifie que nos clients possèdent bien une adresse ip grâce au dhcp.
 
