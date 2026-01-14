@@ -48,13 +48,13 @@ Je teste la connectivité vers [www.woodytoys.lab](http://www.woodytoys.lab/) :
 <img width="945" height="168" alt="image" src="https://github.com/user-attachments/assets/bed71c80-28e0-45f6-b906-b3eab5abccdf" />
 
 
-**Utilisation de dig : **
+**Utilisation de dig :**
 
 Test de connectivité avec dig vers woodytoys.lab : 
 
 <img width="945" height="584" alt="image" src="https://github.com/user-attachments/assets/a37e51a5-e2e6-48eb-b117-e10f6e5eeeb1" />
 
-**Utilisation de netstat : **
+**Utilisation de netstat :**
 
 Netstat -nltp sur le serveur web :
 
@@ -63,7 +63,7 @@ Netstat -nltp sur le serveur web :
 Le port 8000 ne devrait pas être là, le fait qu’il soi la fait qu’un user devra automatiquement encoder le port 8000 à la fin de sont lien web pour que celui-ci s’ouvre.
 
 
-**Utilisation de links : **
+**Utilisation de links :**
 
 Links vers [www.woodytoys.lab](http://www.woodytoys.lab/) : 
 
