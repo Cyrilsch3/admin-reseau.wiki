@@ -6,6 +6,8 @@ Auteur(s) : Cyril Schweicher
 
 Date : 26-11-25
 
+Usage de l'IA : Non
+
 ### 1. Bug Report
 Pour information, nous sommes sur un OS Linux. Sur une machine GNS3. 
 
