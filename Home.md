@@ -7,4 +7,4 @@ Lien vers troubleshooting dhcp : [ici](https://github.com/Cyrilsch3/admin-reseau
 Lien vers troubleshooting dns : [ici](https://github.com/Cyrilsch3/admin-reseau/wiki/Troubleshooting-DNS)
 
 
-Lien vers troubleshooting dns : [ici](url)
+Lien vers troubleshooting dns : [ici](https://github.com/Cyrilsch3/admin-reseau/wiki/Troubleshooting-web)
