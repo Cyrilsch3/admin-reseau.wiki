@@ -54,7 +54,7 @@ Et sur atelier :
 
 <img width="945" height="335" alt="image" src="https://github.com/user-attachments/assets/6b25cb2b-938a-49b8-872c-05222917a9bd" />
 
-**Ping vers le serveur dhcp depuis client et visualisation sur Wireshark : **
+**Ping vers le serveur dhcp depuis client et visualisation sur Wireshark :**
 
 Je regarde ensuite si j’obtiens bien une ip sur mes clients après avoir lancé le service 
 
