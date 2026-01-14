@@ -4,6 +4,8 @@ Auteur(s) : Cyril Schweicher
 
 Date : 14-01-26
 
+Usage de l'IA : Non
+
 Enoncé : 
 
 Depuis peu, les employés et la direction de WoodyToys se plaignent de ne plus pouvoir 
