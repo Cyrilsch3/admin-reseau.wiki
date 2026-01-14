@@ -75,13 +75,15 @@ Links vers blog.woodytoys.lab :
 
 On est ramené à la même page que la page http://www.woodytoys.lab/. C’est problématique !
 
-3. Identification et correction du problème ## 
+## 3. Identification et correction du problème 
 
 Pour avoir accès à la page blog.woodytoys.lab, on doit mentionner le port 8000 que l’on à dans notre netstat -nltp. Quand on entre le links http://blog.woodytoys.lab:8000/, on obtient :
 
 <img width="945" height="145" alt="image" src="https://github.com/user-attachments/assets/ecc0d741-7318-464f-997f-bfaaaf2dbdbe" />
 
 On obtient la bonne page mais c’est problématique du côté client car celui-ci ne devrait pas devoir écrire le port 8000 pour que la bonne page s’ouvre.
+
+## 4. Résolution du problème
 
 Le problème vient donc de la configuration du site woodytoys.lab. On va donc aller corriger ce fichier : 
 
