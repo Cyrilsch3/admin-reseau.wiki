@@ -26,14 +26,14 @@ Démarrage service mail avec : service postfix start --> succès
 ## 2.Collecte des symptômes 
 
 
-**Ip a :**bsuaés**
+**Ip a**
 
 On vérifie que nos clients possèdent bien une adresse ip grâce au dhcp.
 
 <img width="945" height="335" alt="image" src="https://github.com/user-attachments/assets/65eb5de3-c554-4e30-952c-2d27987a883a" />
 
 
-**Utilisation de ping : **
+**Utilisation de ping :**
 
 Ping [www.google.com](http://www.google.com/)
 
