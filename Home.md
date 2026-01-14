@@ -4,7 +4,7 @@ Un exemple de rapport de troubleshooting est disponible [ici](https://github.com
 
 Lien vers troubleshooting dhcp : [ici](https://github.com/Cyrilsch3/admin-reseau/wiki/Troubleshooting-DHCP)
 
-Lien vers troubleshooting dns : [ici]()
+Lien vers troubleshooting dns : [ici](https://github.com/Cyrilsch3/admin-reseau/wiki/Troubleshooting-DNS)
 
 
 
