@@ -1,5 +1,9 @@
 # Troubleshooting-dhcp-1 
 
+Auteur(s) : Cyril Schweicher
+
+Date : 14-01-26
+
 Enoncé : 
 
 Depuis peu, les employés et la direction de WoodyToys se plaignent de ne plus pouvoir 
